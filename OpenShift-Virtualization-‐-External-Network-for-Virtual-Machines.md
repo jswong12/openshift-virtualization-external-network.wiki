@@ -47,7 +47,7 @@ node2.br-ex-network   Available   31s          SuccessfullyConfigured
 node3.br-ex-network   Available   25s          SuccessfullyConfigured
 ```
 
-Note:  If the above does now work, create the following YAML (br-ex-nncp.yaml).
+Note:  If the above does not work, create the following YAML (br-ex-nncp.yaml).
 ```
 apiVersion: nmstate.io/v1
 kind: NodeNetworkConfigurationPolicy
